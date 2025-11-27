@@ -1,0 +1,17 @@
+# LLM-Local - 基础依赖 (CPU/通用)
+
+# 核心依赖
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.24.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# 工具库
+pyyaml>=6.0
+tqdm>=4.65.0
+colorama>=0.4.6
+
+# 可选: API 服务
+# fastapi>=0.104.0
+# uvicorn>=0.24.0

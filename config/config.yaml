@@ -1,0 +1,62 @@
+# 模型配置
+model:
+  # 默认模型 ID
+  #default_model: "Qwen/Qwen2.5-1.5B-Instruct"
+  
+  # 可选的其他模型 (取消注释以使用)
+  default_model: "Qwen/Qwen2.5-7B-Instruct"
+  # default_model: "meta-llama/Llama-3.2-3B-Instruct"
+  # default_model: "mlx-community/Qwen2.5-1.5B-Instruct-4bit"  # MLX 量化版本
+  
+  # PyTorch 数据类型 (float16 / float32 / bfloat16)
+  torch_dtype: "float16"
+  
+  # 生成参数
+  max_new_tokens: 512
+  temperature: 0.7
+  top_p: 0.9
+  do_sample: true
+
+# 系统配置
+system:
+  # 设备偏好 (auto / mps / cuda / cpu)
+  # auto: 自动检测最佳设备
+  device_preference: "auto"
+  
+  # 后端偏好 (auto / mlx / pytorch)
+  # auto: 在 Apple Silicon 上优先使用 MLX,否则使用 PyTorch
+  backend_preference: "auto"
+
+# 对话配置
+chat:
+  # 系统提示词
+  system_prompt: "你是一个乐于助人的AI助手。"
+  
+  # 是否启用流式输出
+  stream: true
+
+# 高级配置 (可选)
+advanced:
+  # HuggingFace Hub 缓存目录
+  # 模型将下载到项目根目录下的 models 文件夹
+  cache_dir: "./models"
+  
+  # 是否信任远程代码
+  trust_remote_code: true
+  
+  # 日志级别 (DEBUG / INFO / WARNING / ERROR / CRITICAL)
+  log_level: "INFO"
+
+# 日志配置
+logging:
+  # 日志目录
+  log_dir: "./logs"
+  
+  # 是否输出到控制台
+  console_output: true
+  
+  # 是否输出到文件
+  file_output: true
+  
+  # 是否记录详细的生成信息 (prompt/response)
+  log_generation: false

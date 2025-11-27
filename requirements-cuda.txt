@@ -1,0 +1,25 @@
+# LLM-Local - NVIDIA GPU (CUDA) 依赖
+
+# PyTorch with CUDA support
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.24.0
+
+# 额外的 GPU 优化库
+bitsandbytes>=0.41.0  # 量化支持
+flash-attn>=2.3.0  # Flash Attention (可选)
+
+# 基础依赖
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+pyyaml>=6.0
+tqdm>=4.65.0
+colorama>=0.4.6
+
+# 可选: API 服务
+# fastapi>=0.104.0
+# uvicorn>=0.24.0
+
+# 注意: 
+# 1. torch 需要安装 CUDA 版本: pip install torch --index-url https://download.pytorch.org/whl/cu118
+# 2. flash-attn 需要编译,可能安装失败,不影响基础功能
